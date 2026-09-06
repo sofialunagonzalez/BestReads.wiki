@@ -1,6 +1,6 @@
 # Welcome to the BestReads wiki!
 
-Voy a crear una aplicación para poder registrar tus lecturas que permite obtener estadisticas de tus lecturas, graficos. También crear una sociedad donde compartir y comentar lecturas mejor que Goodreads porque va a estar enfocada a los requisitos de los propios usuarios, añadir requisitos y mejorar la interfaz de usuario.
+Una aplicación para [tipo de usuario] que permite [necesidad principal] y [necesidad secundaria], ofreciendo una experiencia mejor que Goodreads mediante [diferenciador concreto].
 
 * ¿Quién es el usuario principal? ¿Lectores casuales, lectores muy activos, clubs de lectura…? 
 * ¿Qué significa exactamente “registrar tus lecturas”? ¿Solo leído/no leído, o progreso, fechas, páginas, relecturas, abandonados…?
