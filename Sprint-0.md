@@ -8,3 +8,7 @@ Una aplicación para [tipo de usuario] que permite [necesidad principal] y [nece
 * En la parte social, ¿qué quieres priorizar: reseñas, comentarios, seguir usuarios, clubs, recomendaciones?
 * ¿Qué problemas concretos de Goodreads quieres resolver con la interfaz?
 * ¿Cómo recogerías esos “requisitos de los propios usuarios”? Este punto puede convertirse incluso en una feature futura interesante.
+
+## MVP
+1. 
+2. 
